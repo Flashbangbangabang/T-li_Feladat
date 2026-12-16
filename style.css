@@ -1,0 +1,123 @@
+@import url('https://googleapis.com');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    padding: 20px;
+}
+
+/* Főoldal háttér */
+.home-bg {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+/* Mikulás oldal háttér */
+.santa-bg {
+    background: linear-gradient(135deg, #7f0000, #b71c1c, #d32f2f);
+}
+
+/* Karácsony oldal háttér */
+.xmas-bg {
+    background: linear-gradient(135deg, #0b3d2e, #145a32, #1e8449);
+}
+
+h1 {
+    font-family: 'Mountains of Christmas', cursive;
+    font-size: 3.5rem;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+p.subtitle {
+    font-size: 1.1rem;
+    margin-bottom: 40px;
+    opacity: 0.9;
+}
+
+/* Kártyák a főoldalon */
+.cards-container {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 20px;
+    padding: 35px 25px;
+    width: 280px;
+    text-decoration: none;
+    color: #fff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.35);
+}
+
+.card .icon {
+    font-size: 4.5rem;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.card h2 {
+    font-family: 'Mountains of Christmas', cursive;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+/* Aloldal tartalomdoboz */
+.content-box {
+    background: rgba(255, 255, 255, 0.14);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 24px;
+    padding: 40px;
+    max-width: 650px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3);
+}
+
+.content-box .big-icon {
+    font-size: 5rem;
+    margin-bottom: 15px;
+}
+
+.content-box p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+/* Vissza gomb */
+.back-btn {
+    display: inline-block;
+    padding: 12px 28px;
+    background: #fff;
+    color: #222;
+    font-weight: 600;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.back-btn:hover {
+    background: #f1c40f;
+    transform: scale(1.05);
+}
